@@ -205,12 +205,49 @@
     <p class="note">左：外見を後回しにしていた頃のあーや ／ 右：今のあーや</p>
   </section>
 
+<style>
+  .timeline{display:grid; gap:10px; margin-top:18px;}
+  .tl-item{display:flex; gap:12px; align-items:center; background:var(--card); border-radius:16px; padding:11px 16px; box-shadow:0 4px 14px rgba(38,38,58,.07);}
+  .tl-date{flex:none; font-family:"Zen Maru Gothic",sans-serif; font-weight:900; font-size:13px; border-radius:999px; padding:4px 12px; white-space:nowrap;}
+  .tl-item:nth-child(5n+1) .tl-date{background:#ffe3ef; color:var(--hotpink);}
+  .tl-item:nth-child(5n+2) .tl-date{background:#fff3bf; color:#b97f00;}
+  .tl-item:nth-child(5n+3) .tl-date{background:#efe9ff; color:#6a4fd0;}
+  .tl-item:nth-child(5n+4) .tl-date{background:#e2f7e6; color:#2e7d46;}
+  .tl-item:nth-child(5n+5) .tl-date{background:#e3ecff; color:var(--blue);}
+  .tl-text{font-size:14.5px; font-weight:700;}
+  .course-details{display:grid; gap:16px; margin-top:18px;}
+  .course-detail{background:var(--card); border-radius:22px; padding:20px 22px; box-shadow:0 8px 24px rgba(38,38,58,.10); border-top:8px solid var(--blue);}
+  .course-detail.vip{border-top-color:var(--hotpink);}
+  .course-detail h3{font-size:19px; margin-bottom:4px;}
+  .course-detail h3 span{color:var(--blue);}
+  .course-detail.vip h3 span{color:var(--hotpink);}
+  .course-detail ul{list-style:none; margin-top:10px;}
+  .course-detail li{font-size:14.5px; padding:7px 0 7px 26px; position:relative; border-bottom:1px dashed #eee;}
+  .course-detail li:last-child{border-bottom:none;}
+  .course-detail li::before{content:"✔"; position:absolute; left:0; color:var(--blue); font-weight:700;}
+  .course-detail.vip li::before{color:var(--hotpink);}
+  .course-detail .cd-sub{font-size:13.5px; color:var(--sub);}
+</style>
+
   <section>
     <h2><span class="dot">●</span> スケジュール</h2>
     <div class="rainbow-line"></div>
     <p class="h2-sub">2026.12.21（月）〜2027.3.7（日）・77日間（11週間）<br>オンライン（Zoom＋専用オープンチャット）</p>
     <div class="slide" style="margin-top:0;"><img src="images/07-schedule-dec-jan.jpg" alt="WINTER SCHEDULE DEC-JAN：12/21 キックオフグルコン①、12/22-28 むくみセミナー、1/11 グルコン②、1/18の週 食養生セミナー、1/25 グルコン③"></div>
     <div class="slide"><img src="images/08-schedule-feb-mar.jpg" alt="WINTER SCHEDULE FEB-MAR：2/1の週 魅せ方セミナー、2/8 グルコン④、2/15の週 第4セミナー、2/22 グルコン⑤、3/1 グルコン⑥、3/7 デニムとミモザの会。グルコン時間調整中"></div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-date">12/21（月）</span><span class="tl-text">キックオフグルコン①</span></div>
+      <div class="tl-item"><span class="tl-date">12/22〜28</span><span class="tl-text">むくみセミナー</span></div>
+      <div class="tl-item"><span class="tl-date">1/11（月）</span><span class="tl-text">グルコン②</span></div>
+      <div class="tl-item"><span class="tl-date">1/18の週</span><span class="tl-text">食養生セミナー</span></div>
+      <div class="tl-item"><span class="tl-date">1/25（月）</span><span class="tl-text">グルコン③</span></div>
+      <div class="tl-item"><span class="tl-date">2/1の週</span><span class="tl-text">魅せ方セミナー</span></div>
+      <div class="tl-item"><span class="tl-date">2/8（月）</span><span class="tl-text">グルコン④</span></div>
+      <div class="tl-item"><span class="tl-date">2/15の週</span><span class="tl-text">第4セミナー・オンラインヨガレッスン</span></div>
+      <div class="tl-item"><span class="tl-date">2/22（月）</span><span class="tl-text">グルコン⑤</span></div>
+      <div class="tl-item"><span class="tl-date">3/1（月）</span><span class="tl-text">グルコン⑥</span></div>
+      <div class="tl-item"><span class="tl-date">3/7（日）</span><span class="tl-text">デニムとミモザの会 🎪</span></div>
+    </div>
     <p class="note">※グルコンは隔週月曜・全6回。時間は調整中だよ。</p>
   </section>
 
@@ -221,6 +258,30 @@
     <div class="slide" style="margin-top:0;"><img src="images/09-standard.jpg" alt="STANDARD COURSE ¥77,000：あーやのグルコン全6回、セミナー全4回、メンバー専用オープンチャット、スタイリング自撮りのお題（2週間に1度）、60分個別セッション、デニムとミモザの会（3/7）への参加権利（参加費35,000円・ランチ込み）"></div>
     <div class="slide"><img src="images/10-vip.jpg" alt="VIP COURSE ¥200,000・限定3名：スタンダードにプラスして、あーやの撮影トータルプロデュースを受けられる超ラッキーな限定3名のコース。ショッピング同行、デニムとミモザの会の参加費込み、撮影プロデュース、撮影の1か月前からの準備サポート"></div>
     <div class="slide"><img src="images/11-vip-photo.jpg" alt="VIP PHOTO PRODUCE：撮影1か月前から準備サポート。専用グループ、準備グルコン2回、グループ内質問・相談し放題"></div>
+    <div class="course-details">
+      <div class="course-detail">
+        <h3>スタンダード <span>¥77,000（税込）</span></h3>
+        <ul>
+          <li>あーやのグルコン全6回（隔週月曜）</li>
+          <li>スペシャルセミナー全4回</li>
+          <li>メンバー専用オープンチャット</li>
+          <li>スタイリング自撮りのお題（2週間に1度）</li>
+          <li>60分個別セッション（¥22,000相当）</li>
+          <li>3/7「デニムとミモザの会」への参加権利（参加費¥35,000・ランチ込み、希望者のみ）</li>
+        </ul>
+      </div>
+      <div class="course-detail vip">
+        <h3>VIP <span>¥200,000（税込・3名限定）</span></h3>
+        <p class="cd-sub">スタンダードの全内容にプラス</p>
+        <ul>
+          <li>ショッピング同行（事前・事後セッション各60分、2027年4月中まで）</li>
+          <li>デニムとミモザの会の参加費込み</li>
+          <li>撮影プロデュース2パターン（あーやのトータルプロデュース撮影／デニムとミモザのプチ撮影）</li>
+          <li>撮影1か月前からの準備サポート（専用グループ・準備グルコン2回・質問し放題）</li>
+        </ul>
+        <p class="note" style="text-align:left;">※ショッピング同行の交通費：札幌・東京は無料、それ以外は別途かかります。</p>
+      </div>
+    </div>
   </section>
 
   <section>
