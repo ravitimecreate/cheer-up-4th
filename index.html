@@ -10,10 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Fredoka:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --pink:#ff5da2; --hotpink:#ff2e88; --blue:#2b44ff; --sky:#7ec8e3;
-    --yellow:#ffd93d; --orange:#ff9f43; --green:#7ed491; --lav:#b9a7f2; --red:#ff3b30;
-    --ink:#26263a; --sub:#6b6b80; --bg:#fffdf7; --card:#ffffff;
-    --rainbow:linear-gradient(90deg,#ff8fb5 0%,#ffb347 18%,#ffd93d 36%,#7ed491 54%,#7ec8e3 72%,#2b44ff 88%,#b9a7f2 100%);
+    --pink:#f6a8c9; --hotpink:#ec3acc; --blue:#3f41e4; --sky:#a9d6e5;
+    --yellow:#f0e283; --orange:#ef8b59; --green:#93dc92; --lav:#8782ed; --red:#f01b1f;
+    --ink:#26263a; --sub:#6b6b80; --bg:#f4f5f2; --card:#ffffff;
+    --rainbow:linear-gradient(90deg,#f6a8c9 0%,#a9d6e5 14%,#ef8b59 28%,#3f41e4 42%,#a7f0a2 56%,#f2e78e 68%,#8782ed 80%,#f01b1f 90%,#ec3acc 100%);
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
@@ -30,12 +30,12 @@
   .hero-copy .en{font-family:"Fredoka",sans-serif; font-weight:700; letter-spacing:.14em; font-size:15px; color:var(--hotpink);}
   .hero-copy h1{font-size:30px; margin:10px 0 12px;}
   .hero-copy h1 .c1{color:var(--hotpink);} .hero-copy h1 .c2{color:var(--blue);}
-  .hero-copy h1 .c3{color:var(--orange);} .hero-copy h1 .c4{color:#3aa655;}
+  .hero-copy h1 .c3{color:var(--orange);} .hero-copy h1 .c4{color:#58b368;}
   .hero-copy p{color:var(--sub); font-size:15px;}
   .date-pill{display:inline-block; margin-top:18px; background:var(--yellow); border-radius:999px; padding:8px 22px; font-family:"Zen Maru Gothic",sans-serif; font-weight:900; font-size:16px; letter-spacing:.04em; box-shadow:0 4px 0 rgba(38,38,58,.12);}
-  .cta{display:inline-block; margin-top:22px; background:linear-gradient(90deg,var(--hotpink),var(--orange)); color:#fff; text-decoration:none; font-family:"Zen Maru Gothic",sans-serif; font-weight:900; font-size:18px; letter-spacing:.08em; padding:15px 44px; border-radius:999px; box-shadow:0 8px 20px rgba(255,46,136,.35);}
+  .cta{display:inline-block; margin-top:22px; background:linear-gradient(90deg,var(--hotpink),var(--orange)); color:#fff; text-decoration:none; font-family:"Zen Maru Gothic",sans-serif; font-weight:900; font-size:18px; letter-spacing:.08em; padding:15px 44px; border-radius:999px; box-shadow:0 8px 20px rgba(236,58,204,.35);}
   .cta:hover{opacity:.92;}
-  .cta.blue{background:linear-gradient(90deg,var(--blue),#7ec8e3);}
+  .cta.blue{background:linear-gradient(90deg,var(--blue),var(--sky));}
   section{margin-top:44px;}
   h2{font-size:24px; margin-bottom:6px;}
   h2 .dot{color:var(--hotpink);}
@@ -70,7 +70,7 @@
   .lecturer img{width:72px; height:72px; object-fit:cover; border-radius:50%; border:3px solid #fff; box-shadow:0 4px 12px rgba(38,38,58,.18); flex:none;}
   .lecturer b{font-family:"Zen Maru Gothic",sans-serif; font-size:15px;}
   .lecturer span{display:block; font-size:13px; color:var(--sub); line-height:1.7;}
-  .host{display:flex; gap:18px; align-items:center; background:linear-gradient(135deg,#fff0f6,#fffbe6); border-radius:22px; padding:20px; margin-top:18px;}
+  .host{display:flex; gap:18px; align-items:center; background:linear-gradient(135deg,#fdeef6,#f3f4ea); border-radius:22px; padding:20px; margin-top:18px;}
   .host img{width:110px; height:110px; object-fit:cover; border-radius:20px; flex:none; box-shadow:0 6px 16px rgba(38,38,58,.18);}
   .host b{font-family:"Zen Maru Gothic",sans-serif; font-size:17px;}
   .host p{font-size:14px; color:var(--sub); margin-top:4px;}
@@ -84,7 +84,7 @@
   .form-card{background:#fff; border:3px solid transparent; background:linear-gradient(#fff,#fff) padding-box, var(--rainbow) border-box; border-radius:26px; padding:28px 22px; margin-top:18px;}
   label{display:block; font-weight:700; font-size:14.5px; margin:20px 0 6px;}
   label .req{color:var(--hotpink); font-size:12px; margin-left:4px;}
-  input[type="text"], input[type="email"], textarea{width:100%; border:2px solid #e8e4f5; border-radius:14px; padding:13px 15px; font-size:16px; font-family:inherit; background:#fffdf7;}
+  input[type="text"], input[type="email"], textarea{width:100%; border:2px solid #e3e4ee; border-radius:14px; padding:13px 15px; font-size:16px; font-family:inherit; background:#fbfcf9;}
   input:focus, textarea:focus{outline:none; border-color:var(--hotpink); box-shadow:0 0 0 3px #ffe3ef;}
   textarea{min-height:100px; resize:vertical;}
   .radio-card{display:block; border:2px solid #e8e4f5; border-radius:16px; padding:14px 16px; margin:8px 0; cursor:pointer; font-size:15px; font-weight:700;}
@@ -94,15 +94,15 @@
   .agree{display:flex; gap:10px; align-items:flex-start; border:2px solid #e8e4f5; border-radius:16px; padding:14px 16px; margin-top:8px; font-size:14px; font-weight:700; cursor:pointer;}
   .agree input{width:20px; height:20px; accent-color:var(--hotpink); flex:none; margin-top:2px;}
   .agree a{color:var(--hotpink);}
-  button.submit{width:100%; margin-top:26px; background:linear-gradient(90deg,var(--hotpink),var(--orange)); color:#fff; border:none; border-radius:999px; padding:17px; font-size:17px; font-weight:900; font-family:"Zen Maru Gothic",sans-serif; letter-spacing:.12em; cursor:pointer; box-shadow:0 8px 20px rgba(255,46,136,.35);}
+  button.submit{width:100%; margin-top:26px; background:linear-gradient(90deg,var(--hotpink),var(--orange)); color:#fff; border:none; border-radius:999px; padding:17px; font-size:17px; font-weight:900; font-family:"Zen Maru Gothic",sans-serif; letter-spacing:.12em; cursor:pointer; box-shadow:0 8px 20px rgba(236,58,204,.35);}
   button.submit:disabled{opacity:.55;}
   .err{color:#b3261e; font-size:14px; margin-top:12px; display:none; font-weight:700;}
   #thanks{display:none; text-align:center; padding:20px 0;}
   #thanks .big{font-family:"Zen Maru Gothic",sans-serif; font-size:22px; font-weight:900; margin-bottom:10px;}
-  .policy{font-size:13px; color:var(--sub); background:#f7f5ff; border-radius:16px; padding:16px 18px; margin-top:20px;}
+  .policy{font-size:13px; color:var(--sub); background:#eef0f7; border-radius:16px; padding:16px 18px; margin-top:20px;}
   .footer{text-align:center; color:var(--sub); font-size:12.5px; margin-top:40px; line-height:2;}
-  .sticky-cta{position:fixed; left:0; right:0; bottom:0; background:rgba(255,253,247,.94); backdrop-filter:blur(6px); border-top:1px solid #f0e6f5; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); text-align:center; z-index:50;}
-  .sticky-cta a{display:block; max-width:480px; margin:0 auto; background:linear-gradient(90deg,var(--hotpink),var(--orange)); color:#fff; text-decoration:none; font-family:"Zen Maru Gothic",sans-serif; font-weight:900; font-size:16px; letter-spacing:.08em; padding:13px; border-radius:999px; box-shadow:0 6px 16px rgba(255,46,136,.35);}
+  .sticky-cta{position:fixed; left:0; right:0; bottom:0; background:rgba(244,245,242,.94); backdrop-filter:blur(6px); border-top:1px solid #e3e4ee; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); text-align:center; z-index:50;}
+  .sticky-cta a{display:block; max-width:480px; margin:0 auto; background:linear-gradient(90deg,var(--hotpink),var(--orange)); color:#fff; text-decoration:none; font-family:"Zen Maru Gothic",sans-serif; font-weight:900; font-size:16px; letter-spacing:.08em; padding:13px; border-radius:999px; box-shadow:0 6px 16px rgba(236,58,204,.35);}
   @media (max-width:560px){
     .hero-copy h1{font-size:25px;}
     h2{font-size:21px;}
@@ -240,6 +240,9 @@
   .ba-grid img{width:100%; height:100%; object-fit:cover;}
   .ba-grid figure:nth-child(7){grid-column:1 / -1; max-width:420px; margin:0 auto; width:100%;}
   @media (max-width:560px){ .ba-grid{grid-template-columns:1fr;} .ba-grid figure:nth-child(7){max-width:none;} }
+  .movie-wrap{max-width:420px; margin:26px auto 0; text-align:center;}
+  .movie-wrap video{width:100%; border-radius:22px; box-shadow:0 10px 26px rgba(38,38,58,.14); display:block; background:#000;}
+  .movie-cap{margin-top:10px; font-size:14px; color:#666;}
 </style>
 
   <section>
@@ -254,6 +257,10 @@
       <figure><img src="images/14-before-after-5.jpg" alt="ビフォーアフター：白ブラウス姿から、ベージュのパフスリーブセットアップ姿へ"></figure>
       <figure><img src="images/14-before-after-6.jpg" alt="ビフォーアフター：ネイビーのニット姿から、黒のジャケット姿へ"></figure>
       <figure><img src="images/14-before-after-7.jpg" alt="ビフォーアフター：鏡越しのカーディガン姿から、ネイビーのポロニット×グレーパンツ姿へ"></figure>
+    </div>
+    <div class="movie-wrap">
+      <video controls preload="none" playsinline poster="images/14-before-after-1.jpg" src="videos/cheer-up-movie.mp4"></video>
+      <p class="movie-cap">🎬 先輩たちの「外見革命」を動画でどうぞ✨</p>
     </div>
     <p class="lead" style="text-align:center; margin-top:22px;">コミットするほどに、<b>別人級！元取れ以上の垢抜けオシャレ女子が続出</b>🎪<br>次は、あなたの番だよ。</p>
     <p style="text-align:center;"><a class="cta" href="#apply">4期に申し込む 🎪</a></p>
