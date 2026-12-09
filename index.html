@@ -171,10 +171,10 @@
   .sticky-cta{position:fixed; left:0; right:0; bottom:0; background:rgba(255,255,255,.95); backdrop-filter:blur(6px); border-top:1px solid #e3e4ee; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); text-align:center; z-index:50;}
   .sticky-cta a{display:block; max-width:480px; margin:0 auto; background:var(--hotpink); color:#fff; text-decoration:none; font-family:"Noto Sans JP",sans-serif; font-weight:900; font-size:16px; letter-spacing:.08em; padding:13px; border-radius:8px; box-shadow:0 6px 16px rgba(236,47,126,.35);}
   @media (max-width:560px){
-    .hero{display:block; min-height:0;}
-    .hero-bg{position:relative; height:600px; grid-template-columns:repeat(2,1fr); grid-template-rows:repeat(4,1fr);}
-    .hero-shade{display:none;}
-    .hero-content{padding:36px 20px 42px; background:#1a1a2e; text-shadow:none;}
+    .hero{min-height:980px;}
+    .hero-bg{grid-template-columns:repeat(2,1fr); grid-template-rows:repeat(4,1fr);}
+    .hero-shade{background:rgba(20,20,40,.22);}
+    .hero-content{padding:40px 20px;}
     .hero h1{font-size:27px;}
     .hero-info{grid-template-columns:1fr;}
     h2{font-size:21px;}
