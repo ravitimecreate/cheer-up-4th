@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cheer UP！4期｜着飾れ、私。愉しめ、人生。— 自分に惚れ直す77日間</title>
 <meta name="description" content="Cheer UP！4期（2026.12.21〜2027.3.7・77日間）「着飾れ、私。愉しめ、人生。」自分に惚れ直す77日間。外見に悩めるあなたも、もっとビジュアプデしたいあなたも。グルコン・セミナー・自撮りのお題で、冬の間におしゃれを楽しみ尽くす外見特化型オンラインサロン。集大成は3/7『デニムとミモザの会』。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cheer UP！4期｜着飾れ、私。愉しめ、人生。— 自分に惚れ直す77日間">
+<meta property="og:description" content="Cheer UP！4期（2026.12.21〜2027.3.7・77日間）「着飾れ、私。愉しめ、人生。」自分に惚れ直す77日間。外見に悩めるあなたも、もっとビジュアプデしたいあなたも。グルコン・セミナー・自撮りのお題で、冬の間におしゃれを楽しみ尽くす外見特化型オンラインサロン。集大成は3/7『デニムとミモザの会』。">
+<meta property="og:url" content="https://cheer-up-4th.vercel.app/">
+<meta property="og:image" content="https://cheer-up-4th.vercel.app/images/banner-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cheer-up-4th.vercel.app/images/banner-og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -85,7 +92,11 @@
   .seminar.s3 .tag{color:var(--blue); border-color:var(--blue);}
   .seminar.s4 .tag{color:#00776f; border-color:var(--green);}
   .lecturer{display:flex; gap:14px; align-items:center; margin-top:14px; background:var(--soft); border-radius:8px; padding:12px 14px;}
-  .lecturer img{width:72px; height:72px; object-fit:cover; border-radius:8px; border:3px solid #fff; box-shadow:0 4px 12px rgba(26,26,46,.18); flex:none;}
+  .lecturers{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px;}
+  .lecturers figure{margin:0;}
+  .lecturers img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:50%; border:3px solid #fff; box-shadow:0 4px 12px rgba(26,26,46,.18); display:block;}
+  .lecturers-note{text-align:center; font-size:13.5px; font-weight:700; margin-top:8px;}
+  .lecturer img{width:72px; height:72px; object-fit:cover; border-radius:50%; border:3px solid #fff; box-shadow:0 4px 12px rgba(26,26,46,.18); flex:none;}
   .lecturer b{font-family:"Noto Sans JP",sans-serif; font-size:16px;}
   .lecturer span{display:block; font-size:14px; color:var(--sub); line-height:1.7;}
   .host{display:flex; gap:18px; align-items:center; background:#fff; border:3px solid var(--hotpink); border-radius:8px; padding:20px; margin-top:18px;}
@@ -231,11 +242,11 @@
       <div class="cheer-letters" aria-label="Cheer UP!"><span style="color:#f6a8c6">C</span><span style="color:#93d5e8">h</span><span style="color:#ffa01f">e</span><span style="color:#2f6fd0">e</span><span style="color:#69c24a">r</span> <span style="color:#ffd800">U</span><span style="color:#b18cff">P</span><span style="color:#e63329">!</span></div>
       <p class="hero-sub">年に一度の期間限定・外見特化型<br>オンラインサロン「Cheer UP！」4期。<br>77日間で、外見も、気分も、人生も、<br>華々しく。</p>
       <ul class="hero-info">
+        <li>2026.12.21（月）〜<br>2027.03.07（日）</li>
         <li>スタンダード ¥77,000（税込）<br>VIP ¥200,000（税込・3名限定）</li>
-        <li><b>特典</b>12/20までのお申込みで個別セッション<br>60分→90分（¥33,000相当）</li>
       </ul>
-      <a class="cta" href="#apply">申し込む</a>
       <p class="hero-deadline">12/20までのお申込みで<br>個別コンサルが90分（33,000円相当）に！</p>
+      <a class="cta" href="#apply">申し込む</a>
     </div>
   </header>
 
@@ -286,8 +297,8 @@
           <h3>ダイエット（むくみ）</h3>
           <p>むくみを取って、軽やかな体へ。冬こそ、体の巡りを整えるチャンス。トレーナーと一緒に、動いてスッキリ！</p>
           <div class="lecturer">
-            <img src="images/instructor-yuta.jpg" alt="トレーナーのユータ">
-            <div><b>ユータ（トレーナー）</b><span>合トレで一緒に動いてくれる、頼れるトレーナー。先着1名はユータの合トレへ無料ご招待（都内）。</span></div>
+            <img src="images/instructor-yuta.jpg" alt="トレーナーのユータさん">
+            <div><b>ユータさん（トレーナー）</b><span>合トレで一緒に動いてくれる、頼れるトレーナー。先着1名はユータさんの合トレへ無料ご招待（都内）。</span></div>
           </div>
         </div>
       </div>
@@ -296,6 +307,11 @@
           <span class="tag">第2回・1/18の週</span>
           <h3>ダイエット（食養生）</h3>
           <p>食べて整える、食養生ダイエット。我慢するダイエットじゃなく、体の内側からキレイになる食べ方を学ぶよ。</p>
+          <div class="lecturers">
+            <figure><img src="images/instructor-shokuyojo-1.jpg" alt="食養生の講師。花柄のエプロン姿で瓶を手にする女性" style="object-position:65% 50%;"></figure>
+            <figure><img src="images/instructor-shokuyojo-2.jpg" alt="食養生の講師。ピンクのエプロン姿でキッチンに立つ女性" style="object-position:50% 20%;"></figure>
+          </div>
+          <p class="lecturers-note">食養生セミナーの講師のお二人</p>
         </div>
       </div>
       <div class="seminar s3">
@@ -310,6 +326,10 @@
           <span class="tag">毎月1回・オンラインヨガ</span>
           <h3>月1ヨガレッスン</h3>
           <p>月に1度のオンラインヨガレッスン。おうちでできるヨガで、体をほぐして心もほぐして、しなやかな私へ。</p>
+          <div class="lecturer">
+            <img src="images/instructor-sayapi.jpg" alt="ヨガ講師のさやぴ" style="object-position:50% 35%;">
+            <div><b>さやぴ（ヨガ）</b><span>月に1度のオンラインヨガで、体も心もほぐしてくれるよ。</span></div>
+          </div>
         </div>
       </div>
     </div>
