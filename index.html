@@ -34,7 +34,8 @@
   /* hero */
   .hero{position:relative; margin:0 -16px; min-height:680px; display:flex; align-items:center; justify-content:center; overflow:hidden; background:#141428;}
   .hero-bg{position:absolute; inset:0; display:grid; grid-template-columns:repeat(4,1fr); grid-template-rows:repeat(2,1fr);}
-  .hero-bg img{width:100%; height:100%; object-fit:cover;}
+  .hero-bg picture{display:block; width:100%; height:100%;}
+  .hero-bg img{width:100%; height:100%; object-fit:cover; display:block;}
   .hero-shade{position:absolute; inset:0; background:rgba(20,20,40,.32);}
   .hero-content{position:relative; z-index:1; text-align:center; color:#fff; padding:56px 20px; width:100%; max-width:720px; text-shadow:0 2px 12px rgba(0,0,0,.5);}
   .hero-en{font-family:"Anton",sans-serif; letter-spacing:.14em; font-size:18px; font-style:italic; color:#fff;}
@@ -170,8 +171,10 @@
   .sticky-cta{position:fixed; left:0; right:0; bottom:0; background:rgba(255,255,255,.95); backdrop-filter:blur(6px); border-top:1px solid #e3e4ee; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); text-align:center; z-index:50;}
   .sticky-cta a{display:block; max-width:480px; margin:0 auto; background:var(--hotpink); color:#fff; text-decoration:none; font-family:"Noto Sans JP",sans-serif; font-weight:900; font-size:16px; letter-spacing:.08em; padding:13px; border-radius:8px; box-shadow:0 6px 16px rgba(236,47,126,.35);}
   @media (max-width:560px){
-    .hero{min-height:980px;}
-    .hero-bg{grid-template-columns:repeat(2,1fr); grid-template-rows:repeat(4,1fr);}
+    .hero{display:block; min-height:0;}
+    .hero-bg{position:relative; height:600px; grid-template-columns:repeat(2,1fr); grid-template-rows:repeat(4,1fr);}
+    .hero-shade{display:none;}
+    .hero-content{padding:36px 20px 42px; background:#1a1a2e; text-shadow:none;}
     .hero h1{font-size:27px;}
     .hero-info{grid-template-columns:1fr;}
     h2{font-size:21px;}
@@ -202,14 +205,14 @@
 
   <header class="hero">
     <div class="hero-bg">
-      <img src="images/16-gallery-03.jpg" alt="黒いドレスで大笑いするあーや" style="object-position:50% 40%;">
-      <img src="images/16-gallery-09.jpg" alt="5人の仲間が笑いながら歩く姿" style="object-position:50% 40%;">
-      <img src="images/16-gallery-01.jpg" alt="あーやがゆったりとソファでくつろぐ姿" style="object-position:20% 20%;">
-      <img src="images/16-gallery-10.jpg" alt="青山グランドホテルの前で並ぶ5人の仲間" style="object-position:50% 40%;">
-      <img src="images/16-gallery-05.jpg" alt="チェックのオフショルダーとロングブーツでソファに座る姿" style="object-position:50% 30%;">
-      <img src="images/16-gallery-12.jpg" alt="ベンチに座る8人の仲間たち" style="object-position:50% 40%;">
-      <img src="images/16-gallery-07.jpg" alt="ニットとチェックのパンツで立つ姿" style="object-position:50% 25%;">
-      <img src="images/16-gallery-06.jpg" alt="白いシャツで鏡を見るあーや" style="object-position:75% 40%;">
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-01.jpg"><img src="images/16-gallery-03.jpg" alt="黒いドレスで大笑いするあーや" style="object-position:50% 40%;"></picture>
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-02.jpg"><img src="images/16-gallery-09.jpg" alt="5人の仲間が笑いながら歩く姿" style="object-position:50% 40%;"></picture>
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-03.jpg"><img src="images/16-gallery-01.jpg" alt="あーやがゆったりとソファでくつろぐ姿" style="object-position:20% 20%;"></picture>
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-04.jpg"><img src="images/16-gallery-10.jpg" alt="青山グランドホテルの前で並ぶ5人の仲間" style="object-position:50% 40%;"></picture>
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-05.jpg"><img src="images/16-gallery-05.jpg" alt="チェックのオフショルダーとロングブーツでソファに座る姿" style="object-position:50% 30%;"></picture>
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-06.jpg"><img src="images/16-gallery-12.jpg" alt="ベンチに座る8人の仲間たち" style="object-position:50% 40%;"></picture>
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-07.jpg"><img src="images/16-gallery-07.jpg" alt="ニットとチェックのパンツで立つ姿" style="object-position:50% 25%;"></picture>
+      <picture><source media="(max-width:560px)" srcset="images/hero-face-08.jpg"><img src="images/16-gallery-06.jpg" alt="白いシャツで鏡を見るあーや" style="object-position:75% 40%;"></picture>
     </div>
     <div class="hero-shade"></div>
     <div class="hero-content">
