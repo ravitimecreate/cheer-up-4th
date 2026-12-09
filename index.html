@@ -129,7 +129,10 @@
   .ba-grid figure:nth-child(7){grid-column:1 / -1; max-width:420px; margin:0 auto; width:100%;}
   @media (max-width:560px){ .ba-grid{grid-template-columns:1fr;} .ba-grid figure:nth-child(7){max-width:none;} }
   .movie-wrap{max-width:420px; margin:26px auto 0; text-align:center;}
-  .movie-wrap video{width:100%; border-radius:8px; box-shadow:0 10px 26px rgba(26,26,46,.14); display:block; background:#000;}
+  .movie-link{position:relative; display:block; border-radius:8px; overflow:hidden; box-shadow:0 10px 26px rgba(26,26,46,.14); text-decoration:none;}
+  .movie-link img{width:100%; display:block;}
+  .movie-play{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:72px; height:72px; border-radius:50%; background:var(--hotpink); color:#fff; font-size:28px; line-height:72px; text-align:center; box-shadow:0 8px 20px rgba(0,0,0,.35);}
+  .movie-text{position:absolute; left:0; right:0; bottom:0; background:rgba(26,26,46,.75); color:#fff; font-weight:900; font-size:15.5px; padding:12px 14px;}
   .movie-cap{margin-top:10px; font-size:15px; color:#555;}
   /* gallery */
   .gallery-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:18px;}
@@ -395,8 +398,12 @@
       <figure><img src="images/14-before-after-7.jpg" alt="ビフォーアフター：鏡越しのカーディガン姿から、ネイビーのポロニット×グレーパンツ姿へ"></figure>
     </div>
     <div class="movie-wrap">
-      <video controls preload="none" playsinline poster="images/14-before-after-1.jpg" src="videos/cheer-up-movie.mp4"></video>
-      <p class="movie-cap">先輩たちの「外見革命」を動画でどうぞ</p>
+      <a class="movie-link" href="movie.html">
+        <img src="images/14-before-after-1.jpg" alt="先輩たちのビフォーアフター">
+        <span class="movie-play">▶</span>
+        <span class="movie-text">先輩たちの「外見革命」を動画で見る</span>
+      </a>
+      <p class="movie-cap">タップすると、動画ページが開くよ</p>
     </div>
     <p class="lead" style="text-align:center; margin-top:22px;">コミットするほどに、<b>別人級！元取れ以上の垢抜けオシャレ女子が続出</b><br>次は、あなたの番だよ。</p>
     <p style="text-align:center;"><a class="cta" href="#apply">4期に申し込む</a></p>
