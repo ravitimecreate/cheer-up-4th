@@ -42,7 +42,7 @@
   .hero h1{font-size:34px; margin:12px 0 10px; line-height:1.4;}
   .hero-tape{display:inline-block; background:var(--yellow); color:#1a1a2e; font-weight:900; font-size:16px; padding:6px 18px; border-radius:4px; transform:rotate(-1deg); margin-top:14px; text-shadow:none;}
   .hero-sub{font-size:16px; font-weight:700;}
-  .hero-info{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:26px auto 0; text-align:left;}
+  .hero-info{display:grid; grid-template-columns:1fr; gap:10px; margin:26px auto 0; text-align:center;}
   .hero-info li{list-style:none; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.4); border-radius:8px; padding:12px 14px; font-size:15px; font-weight:700; line-height:1.7;}
   .hero-info li b{display:block; font-size:13px; letter-spacing:.12em; color:var(--yellow);}
   .cta{display:inline-block; margin-top:26px; background:var(--hotpink); color:#fff; text-decoration:none; font-family:"Noto Sans JP",sans-serif; font-weight:900; font-size:18px; letter-spacing:.08em; padding:15px 44px; border-radius:8px; box-shadow:0 8px 20px rgba(236,47,126,.4);}
@@ -125,14 +125,22 @@
   .perk p{margin-top:8px; font-size:15.5px;}
   /* before/after */
   .ba-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px;}
-  .ba-grid figure{border-radius:8px; overflow:hidden; box-shadow:0 10px 26px rgba(26,26,46,.14);}
-  .ba-grid img{width:100%; height:100%; object-fit:cover;}
-  .ba-grid figure:nth-child(7){grid-column:1 / -1; max-width:420px; margin:0 auto; width:100%;}
-  @media (max-width:560px){ .ba-grid{grid-template-columns:1fr;} .ba-grid figure:nth-child(7){max-width:none;} }
+  .ba-grid figure{border-radius:8px; overflow:hidden; box-shadow:0 10px 26px rgba(26,26,46,.14); background:#fff;}
+  .ba-grid figure img{width:100%; aspect-ratio:570/470; object-fit:cover;} /* アフター写真のもとの比率（570×470）にビフォーを合わせる */
+  .ba-grid figcaption{padding:12px 14px; font-size:14.5px; font-weight:700; line-height:1.6; text-align:center; background:#fff; color:var(--ink);}
+  @media (max-width:560px){ .ba-grid{grid-template-columns:1fr;} }
+  /* ba slider: 先輩たちのビフォーアフターを横スライドで全員見せる */
+  .ba-slider{display:flex; gap:14px; margin-top:18px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding:6px 2px 14px; scrollbar-width:thin;}
+  .ba-slider figure{flex:0 0 78%; scroll-snap-align:start; border-radius:8px; overflow:hidden; box-shadow:0 10px 26px rgba(26,26,46,.14);}
+  .ba-slider img{width:100%; height:100%; object-fit:cover;}
+  .ba-slider figure img{transition:transform .45s ease;}
+  .ba-slider figure:hover img{transform:scale(1.04);}
+  @media (min-width:561px){ .ba-slider figure{flex-basis:320px;} }
+  .slider-hint{text-align:center; font-size:14px; font-weight:700; color:var(--sub); margin-top:12px;}
   .movie-wrap{max-width:420px; margin:26px auto 0; text-align:center;}
   .movie-link{position:relative; display:block; border-radius:8px; overflow:hidden; box-shadow:0 10px 26px rgba(26,26,46,.14); text-decoration:none;}
   .movie-link img{width:100%; display:block;}
-  .movie-play{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:72px; height:72px; border-radius:50%; background:var(--hotpink); color:#fff; font-size:28px; line-height:72px; text-align:center; box-shadow:0 8px 20px rgba(0,0,0,.35);}
+  .movie-play{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:72px; height:72px; border-radius:8px; background:var(--hotpink); color:#fff; font-size:28px; line-height:72px; text-align:center; box-shadow:0 8px 20px rgba(0,0,0,.35);}
   .movie-text{position:absolute; left:0; right:0; bottom:0; background:rgba(26,26,46,.75); color:#fff; font-weight:900; font-size:15.5px; padding:12px 14px;}
   .movie-cap{margin-top:10px; font-size:15px; color:#555;}
   /* faq */
@@ -162,6 +170,7 @@
   #thanks .big{font-family:"Noto Sans JP",sans-serif; font-size:22px; font-weight:900; margin-bottom:10px;}
   .policy{font-size:14px; color:var(--sub); background:var(--soft); border-radius:8px; padding:16px 18px; margin-top:20px;}
   .footer{text-align:center; color:var(--sub); font-size:13.5px; margin-top:40px; line-height:2;}
+  .footer-en{font-family:"Anton",sans-serif; letter-spacing:.14em;}
   .sticky-cta{position:fixed; left:0; right:0; bottom:0; background:rgba(255,255,255,.95); backdrop-filter:blur(6px); border-top:1px solid #e3e4ee; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); text-align:center; z-index:50;}
   .sticky-cta a{display:block; max-width:480px; margin:0 auto; background:var(--hotpink); color:#fff; text-decoration:none; font-family:"Noto Sans JP",sans-serif; font-weight:900; font-size:16px; letter-spacing:.08em; padding:13px; border-radius:8px; box-shadow:0 6px 16px rgba(236,47,126,.35);}
   @media (max-width:560px){
@@ -170,15 +179,20 @@
     .hero-shade{background:rgba(20,20,40,.22);}
     .hero-content{padding:40px 20px;}
     .hero h1{font-size:27px;}
+    .cheer-letters{font-size:54px;}
     .hero-info{grid-template-columns:1fr;}
     h2{font-size:21px;}
     .host{flex-direction:column; text-align:center;}
     .price-sep{display:none;}
     .price-line .vip{display:block; margin-top:2px;}
+    .price-line .price-sep{display:none;}
   }
   /* motion */
   @keyframes cta-pulse{0%,100%{box-shadow:0 6px 16px rgba(236,47,126,.35)}50%{box-shadow:0 6px 26px rgba(236,47,126,.6)}}
   .sticky-cta a{animation:cta-pulse 2.4s ease-in-out infinite;}
+  /* Canvaの表紙そのままの「Cheer UP!」の文字：Anton・1文字ずつ色を変えて、画面手前から大きく入ってきて最後は表示されたまま */
+  .cheer-letters{font-family:"Anton",sans-serif; font-weight:400; font-size:68px; line-height:1.05; margin-top:18px; letter-spacing:.04em; animation:cheer-zoom-in .7s cubic-bezier(.2,1.4,.35,1) both;}
+  @keyframes cheer-zoom-in{0%{opacity:0; transform:scale(3.2);}55%{opacity:1; transform:scale(.93);}75%{transform:scale(1.06);}100%{opacity:1; transform:scale(1);}}
   .reveal{opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease;}
   .reveal.visible{opacity:1; transform:translateY(0);}
   .seminar,.voice,.course-detail,.tl-item{transition:transform .3s ease, box-shadow .3s ease;}
@@ -187,6 +201,7 @@
   .ba-grid figure:hover img{transform:scale(1.04);}
   @media (prefers-reduced-motion: reduce){
     .sticky-cta a{animation:none;}
+    .cheer-letters{animation:none;}
     .reveal{opacity:1; transform:none; transition:none;}
     .seminar:hover,.voice:hover,.course-detail:hover,.tl-item:hover{transform:none;}
     .ba-grid figure:hover img{transform:none;}
@@ -213,13 +228,14 @@
       <div class="hero-en">JOYFUL WINTER!</div>
       <h1>着飾れ、私。<br>愉しめ、人生。</h1>
       <div class="hero-tape">— 自分に惚れ直す77日間 —</div>
-      <p class="hero-sub">年に一度の期間限定・外見特化型オンラインサロン「Cheer UP！」4期。<br>77日間で、外見も、気分も、人生も、華々しく。</p>
+      <div class="cheer-letters" aria-label="Cheer UP!"><span style="color:#f6a8c6">C</span><span style="color:#93d5e8">h</span><span style="color:#ffa01f">e</span><span style="color:#2f6fd0">e</span><span style="color:#69c24a">r</span> <span style="color:#ffd800">U</span><span style="color:#b18cff">P</span><span style="color:#e63329">!</span></div>
+      <p class="hero-sub">年に一度の期間限定・外見特化型<br>オンラインサロン「Cheer UP！」4期。<br>77日間で、外見も、気分も、人生も、<br>華々しく。</p>
       <ul class="hero-info">
-        <li><b>いくら</b>スタンダード ¥77,000（税込）／ VIP ¥200,000（税込・3名限定）</li>
-        <li><b>特典</b>12/20までのお申込みで個別セッション60分→90分（¥33,000相当）</li>
+        <li>スタンダード ¥77,000（税込）<br>VIP ¥200,000（税込・3名限定）</li>
+        <li><b>特典</b>12/20までのお申込みで個別セッション<br>60分→90分（¥33,000相当）</li>
       </ul>
       <a class="cta" href="#apply">申し込む</a>
-      <p class="hero-deadline">12/20までのお申込みで個別コンサルが90分（33,000円相当）に！</p>
+      <p class="hero-deadline">12/20までのお申込みで<br>個別コンサルが90分（33,000円相当）に！</p>
     </div>
   </header>
 
@@ -245,7 +261,7 @@
   .text-banner h3{font-size:26px; line-height:1.5;}
   .text-banner p{margin-top:10px; font-size:15.5px; font-weight:700;}
   .chips{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:16px;}
-  .chips span{font-weight:700; font-size:14px; border-radius:999px; padding:5px 14px; background:#fff; color:var(--ink);}
+  .chips span{font-weight:700; font-size:14px; border-radius:6px; padding:5px 14px; background:#fff; color:var(--ink);}
   .event-date{font-weight:900; font-size:17px; color:var(--hotpink); margin-bottom:12px;}
 </style>
 
@@ -306,10 +322,9 @@
     </div>
     <p class="h2-sub" style="margin-top:20px;">あーや自身も、昔は外見を楽しむことを後回しにしていた頃があったの。</p>
     <div class="ba-grid" style="margin-top:10px;">
-      <figure><img src="images/15-aya-before.jpg" alt="外見を楽しむことを後回しにしていた頃のあーや。白いキャップとマスクで、子どもと公園で遊ぶ姿"></figure>
-      <figure><img src="images/aya-portrait.jpg" alt="今のあーや。笑顔で両手をあげる姿"></figure>
+      <figure><img src="images/15-aya-before.jpg" alt="外見を楽しむことを後回しにしていた頃のあーや。白いキャップとマスクで、子どもと公園で遊ぶ姿"><figcaption>外見を楽しむことを<br>後回しにしていた頃のあーや</figcaption></figure>
+      <figure><img src="images/aya-portrait.jpg" alt="今のあーや。笑顔で両手をあげる姿"><figcaption>今のあーや</figcaption></figure>
     </div>
-    <p class="note">左：外見を後回しにしていた頃のあーや ／ 右：今のあーや</p>
   </section>
 
   <section>
@@ -375,7 +390,7 @@
     <h2>🎪 12/20までの申込特典</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <div class="perk">
-      <p class="perk-big">12/20までのお申込みで<br>個別セッション60分→90分（33,000円相当）</p>
+      <p class="perk-big">12/20までのお申込みで<br>個別セッション60分→90分<br>（33,000円相当）</p>
       <p>12/20（日）までにお申し込みいただいた方全員に、通常60分の個別セッションを90分に延長します（33,000円相当）。</p>
     </div>
   </section>
@@ -384,15 +399,16 @@
     <h2>🎪 先輩たちのビフォーアフター</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="h2-sub">史上最強の外見革命！Cheer UP！の先輩たちは、こんなに変わったよ</p>
+    <p class="slider-hint">横にスワイプして、全員見てね →</p>
     <!-- TODO: エリちゃん重複の1枚を差し替え（らび確認待ち） -->
-    <div class="ba-grid">
-      <figure><img src="images/14-before-after-1.jpg" alt="ビフォーアフター：グレーのパーカー姿から、マスタードのジャンプスーツ姿へ"></figure>
+    <div class="ba-slider">
       <figure><img src="images/14-before-after-2.jpg" alt="ビフォーアフター：鏡越しの赤いトップス姿から、黒のチュールドレス姿へ"></figure>
       <figure><img src="images/14-before-after-3.jpg" alt="ビフォーアフター：黒のオフショルダー姿から、黒のレザーショートパンツ姿へ"></figure>
       <figure><img src="images/14-before-after-4.jpg" alt="ビフォーアフター：チェックシャツ姿から、チェックシャツ×クリームのロングスカート姿へ"></figure>
       <figure><img src="images/14-before-after-5.jpg" alt="ビフォーアフター：白ブラウス姿から、ベージュのパフスリーブセットアップ姿へ"></figure>
       <figure><img src="images/14-before-after-6.jpg" alt="ビフォーアフター：ネイビーのニット姿から、黒のジャケット姿へ"></figure>
       <figure><img src="images/14-before-after-7.jpg" alt="ビフォーアフター：鏡越しのカーディガン姿から、ネイビーのポロニット×グレーパンツ姿へ"></figure>
+      <figure><img src="images/14-before-after-1.jpg" alt="ビフォーアフター：グレーのパーカー姿から、マスタードのジャンプスーツ姿へ"></figure>
     </div>
     <div class="movie-wrap">
       <a class="movie-link" href="movie.html">
@@ -469,7 +485,7 @@
     </div>
   </section>
 
-  <p class="footer">Cheer UP！4期<br>2026.12.21 — 2027.03.07<br>77 DAYS OF STYLE, BEAUTY &amp; JOY<br>主宰：イメージコンサルタント Âya（あーや）</p>
+  <p class="footer">Cheer UP！4期<br>2026.12.21 — 2027.03.07<br><span class="footer-en">77 DAYS OF STYLE, BEAUTY &amp; JOY</span><br>主宰：イメージコンサルタント Âya（あーや）</p>
 </div>
 
 <div class="sticky-cta"><a href="#apply">4期に申し込む</a></div>
@@ -519,7 +535,7 @@
         if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target); }
       });
     }, {threshold: 0.12});
-    document.querySelectorAll('section, .slide, .hero, .footer').forEach(function(el){
+    document.querySelectorAll('section, .slide, .footer').forEach(function(el){
       el.classList.add('reveal'); io.observe(el);
     });
   })();
