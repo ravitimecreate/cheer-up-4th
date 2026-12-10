@@ -56,6 +56,24 @@
   .cta:hover{opacity:.92;}
   .hero-deadline{margin-top:14px; font-size:15px; font-weight:900; color:var(--yellow);}
   section{margin-top:44px;}
+  /* colorful section backgrounds (Aya's Canva style) */
+  section.bg{margin-left:-16px; margin-right:-16px; padding:30px 16px 34px; margin-top:0;}
+  section.bg-pink{background:var(--hotpink);}
+  section.bg-teal{background:var(--green);}
+  section.bg-blue{background:var(--blue);}
+  section.bg-orange{background:var(--orange);}
+  section.bg-purple{background:#7c3aed;}
+  section.bg h2{color:#fff;}
+  section.bg .h2-sub{color:rgba(255,255,255,.88);}
+  section.bg .lead{color:#fff;}
+  section.bg .lead b{color:#ffe27a;}
+  section.bg .note{color:rgba(255,255,255,.88);}
+  section.bg .mantra{color:#fff;}
+  section.bg .mantra span:nth-child(odd){color:#ffe27a;}
+  section.bg .mantra span:nth-child(even){color:#fff;}
+  section.bg .price-line .st,section.bg .price-line .vip{color:#fff;}
+  section.bg .event-date{color:#fff;}
+  section.bg .slider-hint{color:rgba(255,255,255,.88);}
   h2{font-size:24px; margin-bottom:6px;}
   .h2-sub{color:var(--sub); font-size:15px; margin-bottom:18px;}
   .rule{display:flex; height:6px; overflow:hidden; margin:0 0 20px;}
@@ -154,6 +172,15 @@
   .course-detail li:last-child{border-bottom:none;}
   .course-detail li::before{content:"✔"; position:absolute; left:0; color:var(--blue); font-weight:700;}
   .course-detail.vip li::before{color:var(--hotpink);}
+  .course-detail.vip{background:linear-gradient(160deg,#1e1e38,#100f24); border:2px solid #d4af37; border-top:8px solid #d4af37; color:#fff; box-shadow:0 14px 36px rgba(0,0,0,.35), 0 0 24px rgba(212,175,55,.25); position:relative; margin-top:16px; padding:26px 24px;}
+  .course-detail.vip h3{color:#ffd700;}
+  .course-detail.vip h3 span{color:#ffd700;}
+  .course-detail.vip .cd-sub{color:#ffe9a8;}
+  .course-detail.vip li{color:#fff; border-bottom:1px dashed rgba(255,255,255,.22);}
+  .course-detail.vip li::before{color:#ffd700;}
+  .course-detail.vip .note{color:#d8d8e8;}
+  .course-detail.vip .vip-value{color:#ffd700; font-weight:900; font-size:16.5px;}
+  .vip-badge{position:absolute; top:-14px; right:16px; background:linear-gradient(135deg,#ffe27a,#d4af37); color:#1a1a2e; font-weight:900; font-size:14px; letter-spacing:.05em; padding:6px 16px; border-radius:20px; box-shadow:0 4px 14px rgba(0,0,0,.35);}
   .course-detail .cd-sub{font-size:14.5px; color:var(--sub);}
   /* perk */
   .perk{background:var(--yellow); border:none; border-radius:8px; padding:24px 22px; text-align:center;}
@@ -277,7 +304,7 @@
     </div>
   </header>
 
-  <section>
+  <section class="bg bg-pink">
     <h2>🎪 ようこそ、Cheer UP！の扉へ</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="lead">ここは、<b>入隊するだけで外見が垢抜けちゃう</b>、年に一度の期間限定大人気外見特化型オンラインサロンよ！</p>
@@ -296,6 +323,9 @@
   .text-banner{border-radius:8px; padding:30px 24px; text-align:center; margin:26px 0;}
   .text-banner.pink{background:var(--hotpink); color:#fff;}
   .text-banner.blue{background:var(--blue); color:#fff;}
+  .banner-zone{margin:0 -16px; padding:26px 16px; background:var(--yellow);}
+  .banner-zone .text-banner{margin:0 0 16px;}
+  .banner-zone .text-banner:last-child{margin-bottom:0;}
   .text-banner h3{font-size:26px; line-height:1.5;}
   .text-banner p{margin-top:10px; font-size:15.5px; font-weight:700;}
   .chips{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:16px;}
@@ -303,6 +333,7 @@
   .event-date{font-weight:900; font-size:17px; color:var(--hotpink); margin-bottom:12px;}
 </style>
 
+  <div class="banner-zone">
   <div class="text-banner pink">
     <h3>色のない冬を、私たちが彩る。</h3>
     <p>冬は内省の季節。外見と向き合い、次の春の開花へ。</p>
@@ -312,26 +343,27 @@
     <div class="chips"><span>クリスマス</span><span>忘年会</span><span>新年会</span><span>帰省</span><span>初詣</span><span>冬の旅行</span></div>
     <p>未来の私を先取りして、出かけよう。</p>
   </div>
+  </div>
 
-  <section>
+  <section class="bg bg-teal">
     <h2>🎪 スペシャルセミナー</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="h2-sub">外見から内面、未来までもが変わる2か月半。プロから学ぶ、セミナー3回＋月1ヨガつき。</p>
     <div class="seminars">
-      <div class="seminar">
+      <div class="seminar s3">
         <div class="body">
           <details>
             <summary>
-              <span class="tag">第1回・1月</span>
-              <h3>ダイエット（むくみ）</h3>
+              <span class="tag">第1回・12月〜動画で学べる</span>
+              <h3>魅せ方（四柱推命）</h3>
               <div class="lecturer">
-                <img src="images/instructor-yuta.jpg" alt="ボディメイクコーチの坂川裕大（ユータさん）">
-                <div><b>ユータさん<br>（ボディメイクコーチ）</b></div>
+                <img src="images/instructor-mari.jpg" alt="四柱推命のまりちゃん">
+                <div><b>まりちゃん<br>（四柱推命×コーチング）</b></div>
               </div>
-              <span class="more-toggle"><span class="t-open">ユータさんの想いをのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
+              <span class="more-toggle"><span class="t-open">魅せ方のヒミツをのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
             </summary>
             <div class="more">
-              <p class="lecturer-bio">坂川裕大（さかがわ ゆうた）<br>運動・食事・生活習慣の指導を通じて一人ひとりの理想の身体づくりをサポート。<br>ABEMA「シャッフルアイランド Season6」にも参加。<br>むくみが起こるメカニズムや原因を知る。食事・運動・生活習慣を整えて本来のフェイスラインやボディラインを引き出す方法をお伝えします。<br>僕がボディメイクを通じて大切にしているのは単に外見を変えることではなくその変化を自信につなげること。<br>「身体が変われば、思考が変わる。思考が変われば、人生が変わる。」<br>自分自身をもっと好きになり、自信を持って毎日を過ごせるようなきっかけを、皆さんに届けられたら嬉しいです。</p>
+              <p class="lecturer-bio">Cheer UP!スペシャルセミナー「魅せ方」担当🌟<br>生まれ持った星からあなたが自然と求められる魅力と"魅せ方のポイント"を読み解くよ🔮<br>それをファッションやメイクにのせて外見でもっと魅せていこう💄✨<br>去年のCheer UP!で自分のブロックに気づいてバビューンと飛び立ったひとり🚀<br>中国人🇨🇳宇宙人👽夫と暮らす20代2児の母👦🏻👶🏻<br>人生は楽しんだもん勝ち✊🍓</p>
             </div>
           </details>
         </div>
@@ -360,20 +392,20 @@
           </details>
         </div>
       </div>
-      <div class="seminar s3">
+      <div class="seminar">
         <div class="body">
           <details>
             <summary>
-              <span class="tag">第3回・12月〜動画で学べる</span>
-              <h3>魅せ方（四柱推命）</h3>
+              <span class="tag">第3回・1月</span>
+              <h3>ダイエット（むくみ）</h3>
               <div class="lecturer">
-                <img src="images/instructor-mari.jpg" alt="四柱推命のまりちゃん">
-                <div><b>まりちゃん<br>（四柱推命×コーチング）</b></div>
+                <img src="images/instructor-yuta.jpg" alt="ボディメイクコーチの坂川裕大（ユータさん）">
+                <div><b>ユータさん<br>（ボディメイクコーチ）</b></div>
               </div>
-              <span class="more-toggle"><span class="t-open">魅せ方のヒミツをのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
+              <span class="more-toggle"><span class="t-open">ユータさんの想いをのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
             </summary>
             <div class="more">
-              <p class="lecturer-bio">Cheer UP!スペシャルセミナー「魅せ方」担当🌟<br>生まれ持った星からあなたが自然と求められる魅力と"魅せ方のポイント"を読み解くよ🔮<br>それをファッションやメイクにのせて外見でもっと魅せていこう💄✨<br>去年のCheer UP!で自分のブロックに気づいてバビューンと飛び立ったひとり🚀<br>中国人🇨🇳宇宙人👽夫と暮らす20代2児の母👦🏻👶🏻<br>人生は楽しんだもん勝ち✊🍓</p>
+              <p class="lecturer-bio">坂川裕大（さかがわ ゆうた）<br>運動・食事・生活習慣の指導を通じて一人ひとりの理想の身体づくりをサポート。<br>ABEMA「シャッフルアイランド Season6」にも参加。<br>むくみが起こるメカニズムや原因を知る。食事・運動・生活習慣を整えて本来のフェイスラインやボディラインを引き出す方法をお伝えします。<br>僕がボディメイクを通じて大切にしているのは単に外見を変えることではなくその変化を自信につなげること。<br>「身体が変われば、思考が変わる。思考が変われば、人生が変わる。」<br>自分自身をもっと好きになり、自信を持って毎日を過ごせるようなきっかけを、皆さんに届けられたら嬉しいです。</p>
             </div>
           </details>
         </div>
@@ -399,7 +431,7 @@
     </div>
     <div class="support">
       <h3>🎪 サポートメンバー</h3>
-      <p class="support-sub">77日間、みんなを支えるよ♡</p>
+      <p class="support-sub">みんなを支えつつ、私たちも外見楽しみ尽くします！♪</p>
       <div class="support-grid">
         <figure><img src="images/support-yukinon.jpg" alt="サポートメンバーのゆきのん"><figcaption>ゆきのん</figcaption></figure>
         <figure><img src="images/support-kanae.jpg" alt="サポートメンバーのかなえ"><figcaption>かなえ</figcaption></figure>
@@ -417,33 +449,33 @@
     <p class="h2-sub" style="margin-top:20px;">あーや自身も、昔は外見を楽しむことを後回しにしていた頃があったの。</p>
     <div class="ba-grid" style="margin-top:10px;">
       <figure><img src="images/15-aya-before.jpg" alt="外見を楽しむことを後回しにしていた頃のあーや。白いキャップとマスクで、子どもと公園で遊ぶ姿"><figcaption>外見を楽しむことを<br>後回しにしていた頃のあーや</figcaption></figure>
-      <figure><img src="images/aya-portrait.jpg" alt="今のあーや。ミモザの花束を持って笑う姿" style="object-position:50% 30%;"><figcaption>今のあーや</figcaption></figure>
+      <figure><img src="images/aya-portrait.jpg" alt="今のあーや。ミモザの花束を持って笑う姿" style="object-position:50% 30%;"><figcaption>未来先取りスタイリングで、<br>公私共に180°爆速好転！しまくりな、<br>今のあーや</figcaption></figure>
     </div>
   </section>
 
-  <section>
+  <section class="bg bg-blue">
     <h2>🎪 スケジュール</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="h2-sub">2026.12.21（月）〜2027.3.7（日）・77日間（11週間）<br>オンライン（Zoom＋専用オープンチャット）</p>
     <div class="timeline">
-      <div class="tl-item"><span class="tl-date">12/21（月）</span><span class="tl-text">キックオフグルコン①</span></div>
+      <div class="tl-item"><span class="tl-date">12/21（月）</span><span class="tl-text">キックオフグルコン①（昼 12:00-13:30）</span></div>
       <div class="tl-item"><span class="tl-date">12月〜</span><span class="tl-text">魅せ方セミナー（動画）</span></div>
       <div class="tl-item"><span class="tl-date">12/30（水）朝</span><span class="tl-text">オンラインヨガレッスン①</span></div>
       <div class="tl-item"><span class="tl-date">1月上旬</span><span class="tl-text">食養生セミナー</span></div>
-      <div class="tl-item"><span class="tl-date">1/11（月）</span><span class="tl-text">グルコン②</span></div>
+      <div class="tl-item"><span class="tl-date">1/11（月）</span><span class="tl-text">グルコン②（夜 20:30-22:00）</span></div>
       <div class="tl-item"><span class="tl-date">1/15（金）夜</span><span class="tl-text">オンラインヨガレッスン②</span></div>
       <div class="tl-item"><span class="tl-date">1月</span><span class="tl-text">むくみセミナー</span></div>
-      <div class="tl-item"><span class="tl-date">1/25（月）</span><span class="tl-text">グルコン③</span></div>
+      <div class="tl-item"><span class="tl-date">1/25（月）</span><span class="tl-text">グルコン③（昼 12:00-13:30）</span></div>
       <div class="tl-item"><span class="tl-date">2/6（土）朝</span><span class="tl-text">オンラインヨガレッスン③</span></div>
-      <div class="tl-item"><span class="tl-date">2/8（月）</span><span class="tl-text">グルコン④</span></div>
-      <div class="tl-item"><span class="tl-date">2/22（月）</span><span class="tl-text">グルコン⑤</span></div>
-      <div class="tl-item"><span class="tl-date">3/1（月）</span><span class="tl-text">グルコン⑥</span></div>
+      <div class="tl-item"><span class="tl-date">2/8（月）</span><span class="tl-text">グルコン④（夜 20:30-22:00）</span></div>
+      <div class="tl-item"><span class="tl-date">2/22（月）</span><span class="tl-text">グルコン⑤（昼 12:00-13:30）</span></div>
+      <div class="tl-item"><span class="tl-date">3/1（月）</span><span class="tl-text">グルコン⑥（夜 20:30-22:00）</span></div>
       <div class="tl-item tl-denim"><span class="tl-date">3/7（日）</span><span class="tl-text">デニムとミモザの会</span></div>
     </div>
-    <p class="note">※グルコンは隔週月曜・全6回。時間は調整中だよ。</p>
+    <p class="note">※グルコンは隔週月曜・全6回。昼12:00-13:30と夜20:30-22:00を交互に行うよ。</p>
   </section>
 
-  <section>
+  <section class="bg bg-orange">
     <h2>🎪 コース</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="price-line"><span class="st">スタンダード ¥77,000</span><span class="price-sep"> ／ </span><span class="vip">VIP ¥200,000（3名限定）</span></p>
@@ -460,20 +492,23 @@
         </ul>
       </div>
       <div class="course-detail vip">
-        <h3>VIP <span>¥200,000（税込・3名限定）</span></h3>
-        <p class="cd-sub">スタンダードの全内容にプラス</p>
+        <span class="vip-badge">限定3名</span>
+        <h3>👑 VIP <span>¥200,000（税込）</span></h3>
+        <p class="cd-sub">あーやをまるっといいとこ取り！で2027年飛躍間違いなし🤲✨</p>
         <ul>
+          <li>スタンダードの全内容</li>
           <li>ショッピング同行（事前・事後セッション各60分、2027年4月中まで）</li>
           <li>デニムとミモザの会の参加費込み</li>
-          <li>撮影プロデュース2パターン（あーやのトータルプロデュース撮影／デニムとミモザのプチ撮影）</li>
+          <li>撮影プロデュース2パターン（あーやのトータルプロデュース撮影／デニムとミモザのプチ撮影）※撮影はどちらも3/7！</li>
           <li>撮影1か月前からの準備サポート（専用グループ・準備グルコン2回・質問し放題）</li>
         </ul>
+        <p class="note vip-value" style="text-align:left;">※通常、撮影プロデュースだけで20万円以上。かなりおトクな内容です！！</p>
         <p class="note" style="text-align:left;">※ショッピング同行の交通費：札幌・東京は無料、それ以外は別途かかります。</p>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="bg bg-purple">
     <h2>🎪 集大成は、デニムとミモザの会</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="event-date">2027年3月7日（日）・都内</p>
@@ -482,7 +517,7 @@
     <p class="note">3/8の国際女性デーへつながる、特別な1日だよ。</p>
   </section>
 
-  <section>
+  <section class="bg bg-pink">
     <h2>🎪 12/20までの申込特典</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <div class="perk">
@@ -491,7 +526,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="bg bg-teal">
     <h2>🎪 先輩たちのビフォーアフター</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="h2-sub">史上最強の外見革命！Cheer UP！の先輩たちは、こんなに変わったよ</p>
@@ -520,7 +555,7 @@
   </section>
 
   <!-- TODO: FAQの答えは下書き・らび/あーや確認待ち -->
-  <section>
+  <section class="bg bg-blue">
     <h2>🎪 よくある質問</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <div class="faq">
@@ -530,16 +565,20 @@
       </div>
       <div class="faq-item">
         <h3>Q. グルコンの時間は？</h3>
-        <p>A. 時間は調整中です。決まり次第お知らせします。</p>
+        <p>A. 昼は12:00-13:30、夜は20:30-22:00です。昼と夜を交互に行います。</p>
       </div>
       <div class="faq-item">
         <h3>Q. 子育て中でも大丈夫？</h3>
         <p>A. はい、大丈夫です。オンライン（Zoom＋専用オープンチャット）なので、おうちから参加できます。自分のペースで進められます。</p>
       </div>
+      <div class="faq-item">
+        <h3>Q. グルコンに参加できなさそうですが、それでも変わりますか？</h3>
+        <p>A. はい！アーカイブもありますし、質問スレッドに質問を投稿しておいてもらえたら、あーやがグルコン時に回答してくれます。ほぼアーカイブ参加で事前質問のみでも、大変身を遂げた方も数名居ます♪</p>
+      </div>
     </div>
   </section>
 
-  <section id="apply">
+  <section class="bg bg-orange" id="apply">
     <h2>🎪 お申し込みフォーム</h2>
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="h2-sub">下記にご入力の上、送信してね！送信をもってお申込み確定となります。</p>
