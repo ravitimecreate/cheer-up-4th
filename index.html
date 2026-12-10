@@ -100,6 +100,22 @@
   .lecturer b{font-family:"Noto Sans JP",sans-serif; font-size:16px;}
   .lecturer span{display:block; font-size:14px; color:var(--sub); line-height:1.7;}
   .lecturer-bio{margin-top:12px;}
+  .seminar summary{list-style:none; cursor:pointer; display:block;}
+  .seminar summary::-webkit-details-marker{display:none;}
+  .seminar summary::marker{display:none;}
+  .seminar .more-toggle{display:block; margin-top:14px; text-align:center; font-size:14px; font-weight:700; color:#be1e63; border:2px solid var(--hotpink); border-radius:6px; padding:9px 12px; background:#fff;}
+  .seminar.s2 .more-toggle{color:#e04e00; border-color:var(--orange);}
+  .seminar.s3 .more-toggle{color:var(--blue); border-color:var(--blue);}
+  .seminar.s4 .more-toggle{color:#00776f; border-color:var(--green);}
+  .seminar .more-toggle .t-close{display:none;}
+  .seminar details[open ] .more-toggle .t-open{display:none;}
+  .seminar details[open ] .more-toggle .t-close{display:inline;}
+  .seminar .more{margin-top:14px;}
+  .seminar .more-toggle{animation:toggle-pulse 2s ease-in-out infinite;}
+  .seminar details[open ] .more-toggle{animation:none;}
+  .seminar .more-toggle .arr{display:inline-block; animation:arr-bounce 1.2s ease-in-out infinite;}
+  @keyframes arr-bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(3px);}}
+  @keyframes toggle-pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.02);}}
   .host{display:flex; gap:18px; align-items:center; background:#fff; border:3px solid var(--hotpink); border-radius:8px; padding:20px; margin-top:18px;}
   .host img{width:110px; height:110px; object-fit:cover; border-radius:8px; flex:none; box-shadow:0 6px 16px rgba(26,26,46,.18);}
   .host b{font-family:"Noto Sans JP",sans-serif; font-size:17px;}
@@ -214,6 +230,8 @@
   @media (prefers-reduced-motion: reduce){
     .sticky-cta a{animation:none;}
     .cheer-letters{animation:none;}
+    .seminar .more-toggle{animation:none;}
+    .seminar .more-toggle .arr{animation:none;}
     .reveal{opacity:1; transform:none; transition:none;}
     .seminar:hover,.voice:hover,.course-detail:hover,.tl-item:hover{transform:none;}
     .ba-grid figure:hover img{transform:none;}
@@ -294,51 +312,81 @@
     <div class="seminars">
       <div class="seminar">
         <div class="body">
-          <span class="tag">第1回・12/22〜28の週</span>
-          <h3>ダイエット（むくみ）</h3>
-          <div class="lecturer">
-            <img src="images/instructor-yuta.jpg" alt="トレーナーのユータさん">
-            <div><b>ユータさん（トレーナー）</b><span>合トレで一緒に動いてくれる頼れるトレーナー。</span></div>
-          </div>
+          <details>
+            <summary>
+              <span class="tag">第1回・12/22〜28の週</span>
+              <h3>ダイエット（むくみ）</h3>
+              <div class="lecturer">
+                <img src="images/instructor-yuta.jpg" alt="ボディメイクコーチの坂川裕大（ユータさん）">
+                <div><b>ユータさん<br>（ボディメイクコーチ）</b></div>
+              </div>
+              <span class="more-toggle"><span class="t-open">ユータさんの想いをのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
+            </summary>
+            <div class="more">
+              <p class="lecturer-bio">坂川裕大（さかがわ ゆうた）<br>運動・食事・生活習慣の指導を通じて一人ひとりの理想の身体づくりをサポート。<br>ABEMA「シャッフルアイランド Season6」にも参加。<br>むくみが起こるメカニズムや原因を知る。食事・運動・生活習慣を整えて本来のフェイスラインやボディラインを引き出す方法をお伝えします。<br>僕がボディメイクを通じて大切にしているのは単に外見を変えることではなくその変化を自信につなげること。<br>「身体が変われば、思考が変わる。思考が変われば、人生が変わる。」<br>自分自身をもっと好きになり、自信を持って毎日を過ごせるようなきっかけを、皆さんに届けられたら嬉しいです。</p>
+            </div>
+          </details>
         </div>
       </div>
       <div class="seminar s2">
         <div class="body">
-          <span class="tag">第2回・1/18の週</span>
-          <h3>内側から整える（食養生）</h3>
-          <p>Cheer UP!スペシャルセミナー「内側から整える」担当🌟<br>腸を整えて心と体を軽くする食の知恵をお届けするよ✨<br>「お正月太り解消レシピ」も担当します🍽</p>
-          <div class="lecturer">
-            <img src="images/instructor-shokuyojo-1.jpg" alt="発酵・麹料理マイスターのおこめちゃん" style="object-position:65% 50%;">
-            <div><b>おこめちゃん<br>（発酵・麹料理マイスター）</b></div>
-          </div>
-          <p class="lecturer-bio">海老名市で発酵調味料・麹料理レッスンをしている。結婚32年目だけど…若々しいばぁば♡<br>心と身体を癒すレイキヒーリングもするよ♡<br>食べて腸活❣️お肌もキレイになってダイエット効果も😍<br>あーやのファッション同行からの見た目から未来先取りしてパートナーシップ🚀したよ♡<br>あなたもCheer UPで愛し愛され幸せを手に入れよう🥰💓</p>
-          <div class="lecturer">
-            <img src="images/instructor-shokuyojo-2.jpg" alt="食養生・腸活のあさみちゃん" style="object-position:50% 20%;">
-            <div><b>あさみちゃん<br>（食養生・腸活）</b></div>
-          </div>
-          <p class="lecturer-bio">鎌倉でチャイ🍵やジャーナリング📝のワークショップを開きながら、<br>お気に入りのお家🏠で好きなものに囲まれてゆったり暮らしている6歳男の子👦のママです♡<br>食べること🍽️から自分を大切にする毎日を🌿</p>
+          <details>
+            <summary>
+              <span class="tag">第2回・1/18の週</span>
+              <h3>内側から整える（食養生）</h3>
+              <div class="lecturer">
+                <img src="images/instructor-shokuyojo-1.jpg" alt="発酵・麹料理マイスターのおこめちゃん" style="object-position:65% 50%;">
+                <div><b>おこめちゃん<br>（発酵・麹料理マイスター）</b></div>
+              </div>
+              <div class="lecturer">
+                <img src="images/instructor-shokuyojo-2.jpg" alt="食養生・腸活のあさみちゃん" style="object-position:50% 20%;">
+                <div><b>あさみちゃん<br>（食養生・腸活）</b></div>
+              </div>
+              <span class="more-toggle"><span class="t-open">2人の食の知恵をのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
+            </summary>
+            <div class="more">
+              <p>Cheer UP!スペシャルセミナー「内側から整える」担当🌟<br>腸を整えて心と体を軽くする食の知恵をお届けするよ✨<br>「お正月太り解消レシピ」も担当します🍽</p>
+              <p class="lecturer-bio"><b>おこめちゃん</b><br>海老名市で発酵調味料・麹料理レッスンをしている。結婚32年目だけど…若々しいばぁば♡<br>心と身体を癒すレイキヒーリングもするよ♡<br>食べて腸活❣️お肌もキレイになってダイエット効果も😍<br>あーやのファッション同行からの見た目から未来先取りしてパートナーシップ🚀したよ♡<br>あなたもCheer UPで愛し愛され幸せを手に入れよう🥰💓</p>
+              <p class="lecturer-bio"><b>あさみちゃん</b><br>鎌倉でチャイ🍵やジャーナリング📝のワークショップを開きながら、<br>お気に入りのお家🏠で好きなものに囲まれてゆったり暮らしている6歳男の子👦のママです♡<br>食べること🍽️から自分を大切にする毎日を🌿</p>
+            </div>
+          </details>
         </div>
       </div>
       <div class="seminar s3">
         <div class="body">
-          <span class="tag">第3回・2/1の週</span>
-          <h3>魅せ方（四柱推命）</h3>
-          <div class="lecturer">
-            <img src="images/instructor-mari.jpg" alt="四柱推命のまりちゃん">
-            <div><b>まりちゃん<br>（四柱推命×コーチング）</b></div>
-          </div>
-          <p class="lecturer-bio">Cheer UP!スペシャルセミナー「魅せ方」担当🌟<br>生まれ持った星からあなたが自然と求められる魅力と"魅せ方のポイント"を読み解くよ🔮<br>それをファッションやメイクにのせて外見でもっと魅せていこう💄✨<br>去年のCheer UP!で自分のブロックに気づいてバビューンと飛び立ったひとり🚀<br>中国人🇨🇳宇宙人👽夫と暮らす20代2児の母👦🏻👶🏻<br>人生は楽しんだもん勝ち✊🍓</p>
+          <details>
+            <summary>
+              <span class="tag">第3回・2/1の週</span>
+              <h3>魅せ方（四柱推命）</h3>
+              <div class="lecturer">
+                <img src="images/instructor-mari.jpg" alt="四柱推命のまりちゃん">
+                <div><b>まりちゃん<br>（四柱推命×コーチング）</b></div>
+              </div>
+              <span class="more-toggle"><span class="t-open">魅せ方のヒミツをのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
+            </summary>
+            <div class="more">
+              <p class="lecturer-bio">Cheer UP!スペシャルセミナー「魅せ方」担当🌟<br>生まれ持った星からあなたが自然と求められる魅力と"魅せ方のポイント"を読み解くよ🔮<br>それをファッションやメイクにのせて外見でもっと魅せていこう💄✨<br>去年のCheer UP!で自分のブロックに気づいてバビューンと飛び立ったひとり🚀<br>中国人🇨🇳宇宙人👽夫と暮らす20代2児の母👦🏻👶🏻<br>人生は楽しんだもん勝ち✊🍓</p>
+            </div>
+          </details>
         </div>
       </div>
       <div class="seminar s4">
         <div class="body">
-          <span class="tag">毎月1回・オンラインヨガ</span>
-          <h3>月1ヨガレッスン</h3>
-          <p>月に1度のオンラインヨガレッスン。おうちでできるヨガで体も心もほぐしてしなやかな私へ。</p>
-          <div class="lecturer">
-            <img src="images/instructor-sayapi.jpg" alt="ヨガ講師のさやぴ" style="object-position:50% 35%;">
-            <div><b>さやぴ（ヨガ）</b><span>月に1度のオンラインヨガで体も心もほぐしてくれるよ。</span></div>
-          </div>
+          <details>
+            <summary>
+              <span class="tag">毎月1回・オンラインヨガ</span>
+              <h3>月1ヨガレッスン</h3>
+              <div class="lecturer">
+                <img src="images/instructor-sayapi.jpg" alt="ヨガ講師のさやぴ" style="object-position:50% 35%;">
+                <div><b>さやぴ（ヨガ）</b></div>
+              </div>
+              <span class="more-toggle"><span class="t-open">さやぴのヨガをのぞく♡ <span class="arr">▼</span></span><span class="t-close">とじる ▲</span></span>
+            </summary>
+            <div class="more">
+              <p>月に1度のオンラインヨガレッスン。おうちでできるヨガで体も心もほぐしてしなやかな私へ。</p>
+              <p class="lecturer-bio">月に1度のオンラインヨガで体も心もほぐしてくれるよ。</p>
+            </div>
+          </details>
         </div>
       </div>
     </div>
