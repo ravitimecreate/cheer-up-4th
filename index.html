@@ -96,6 +96,13 @@
   .lecturers figure{margin:0;}
   .lecturers img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:50%; border:3px solid #fff; box-shadow:0 4px 12px rgba(26,26,46,.18); display:block;}
   .lecturers-note{text-align:center; font-size:13.5px; font-weight:700; margin-top:8px;}
+  .support{margin-top:22px; background:var(--card); border-radius:8px; padding:18px 16px 20px; box-shadow:0 8px 24px rgba(26,26,46,.10);}
+  .support h3{font-size:19px; text-align:center; margin-bottom:4px;}
+  .support-sub{text-align:center; font-size:14px; color:var(--sub); margin-bottom:14px;}
+  .support-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px;}
+  .support-grid figure{margin:0; text-align:center;}
+  .support-grid img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:50%; border:3px solid #fff; box-shadow:0 4px 12px rgba(26,26,46,.18); display:block;}
+  .support-grid figcaption{font-size:14px; font-weight:700; margin-top:8px;}
   .lecturer img{width:72px; height:72px; object-fit:cover; border-radius:50%; border:3px solid #fff; box-shadow:0 4px 12px rgba(26,26,46,.18); flex:none;}
   .lecturer b{font-family:"Noto Sans JP",sans-serif; font-size:16px;}
   .lecturer span{display:block; font-size:14px; color:var(--sub); line-height:1.7;}
@@ -130,6 +137,7 @@
   .tl-item:nth-child(5n+3) .tl-date{background:var(--blue);}
   .tl-item:nth-child(5n+4) .tl-date{background:var(--green);}
   .tl-item:nth-child(5n+5) .tl-date{background:var(--red);}
+  .tl-item.tl-denim .tl-date{background:var(--yellow); color:#1a1a2e;}
   .tl-text{font-size:15.5px; font-weight:700;}
   /* courses */
   .price-line{text-align:center; font-family:"Noto Sans JP",sans-serif; font-weight:900; font-size:17px; margin:8px 0 18px;}
@@ -374,7 +382,7 @@
         <div class="body">
           <details>
             <summary>
-              <span class="tag">毎月1回・オンラインヨガ</span>
+              <span class="tag">全3回・12/30、1/15、2/6</span>
               <h3>月1ヨガレッスン</h3>
               <div class="lecturer">
                 <img src="images/instructor-sayapi.jpg" alt="ヨガ講師のさやぴ" style="object-position:50% 35%;">
@@ -387,6 +395,16 @@
             </div>
           </details>
         </div>
+      </div>
+    </div>
+    <div class="support">
+      <h3>🎪 サポートメンバー</h3>
+      <p class="support-sub">77日間、みんなを支えるよ♡</p>
+      <div class="support-grid">
+        <figure><img src="images/support-yukinon.jpg" alt="サポートメンバーのゆきのん"><figcaption>ゆきのん</figcaption></figure>
+        <figure><img src="images/support-kanae.jpg" alt="サポートメンバーのかなえ"><figcaption>かなえ</figcaption></figure>
+        <figure><img src="images/support-nomugi.jpg" alt="サポートメンバーののむぎ"><figcaption>のむぎ</figcaption></figure>
+        <figure><img src="images/support-rabi.jpg" alt="サポートメンバーのらび"><figcaption>らび</figcaption></figure>
       </div>
     </div>
     <div class="host">
@@ -410,15 +428,17 @@
     <div class="timeline">
       <div class="tl-item"><span class="tl-date">12/21（月）</span><span class="tl-text">キックオフグルコン①</span></div>
       <div class="tl-item"><span class="tl-date">12月〜</span><span class="tl-text">魅せ方セミナー（動画）</span></div>
-      <div class="tl-item"><span class="tl-date">12月〜2月</span><span class="tl-text">オンラインヨガレッスン（全3回）</span></div>
+      <div class="tl-item"><span class="tl-date">12/30（水）朝</span><span class="tl-text">オンラインヨガレッスン①</span></div>
       <div class="tl-item"><span class="tl-date">1月上旬</span><span class="tl-text">食養生セミナー</span></div>
       <div class="tl-item"><span class="tl-date">1/11（月）</span><span class="tl-text">グルコン②</span></div>
+      <div class="tl-item"><span class="tl-date">1/15（金）夜</span><span class="tl-text">オンラインヨガレッスン②</span></div>
       <div class="tl-item"><span class="tl-date">1月</span><span class="tl-text">むくみセミナー</span></div>
       <div class="tl-item"><span class="tl-date">1/25（月）</span><span class="tl-text">グルコン③</span></div>
+      <div class="tl-item"><span class="tl-date">2/6（土）朝</span><span class="tl-text">オンラインヨガレッスン③</span></div>
       <div class="tl-item"><span class="tl-date">2/8（月）</span><span class="tl-text">グルコン④</span></div>
       <div class="tl-item"><span class="tl-date">2/22（月）</span><span class="tl-text">グルコン⑤</span></div>
       <div class="tl-item"><span class="tl-date">3/1（月）</span><span class="tl-text">グルコン⑥</span></div>
-      <div class="tl-item"><span class="tl-date">3/7（日）</span><span class="tl-text">デニムとミモザの会</span></div>
+      <div class="tl-item tl-denim"><span class="tl-date">3/7（日）</span><span class="tl-text">デニムとミモザの会</span></div>
     </div>
     <p class="note">※グルコンは隔週月曜・全6回。時間は調整中だよ。</p>
   </section>
