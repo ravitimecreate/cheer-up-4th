@@ -612,6 +612,9 @@
         <label class="radio-card"><input type="radio" name="pay" value="銀行お振込み">銀行お振込み</label>
         <label class="radio-card"><input type="radio" name="pay" value="PayPal（4％の手数料をご負担いただきます）">PayPal<small>4％の手数料をご負担いただきますこと、ご了承ください。</small></label>
 
+        <label>紹介者（任意）</label>
+        <input type="text" id="f-referrer" placeholder="ご紹介者がいればお名前をどうぞ">
+
         <label>ご質問・メッセージ（任意）</label>
         <textarea id="f-msg" placeholder="気になること、聞きたいことがあればどうぞ♪"></textarea>
 
@@ -649,6 +652,7 @@
     var course = document.querySelector('input[name="course"]:checked');
     var pay = document.querySelector('input[name="pay"]:checked');
     var agree = document.getElementById('f-agree').checked;
+    var referrer = document.getElementById('f-referrer').value.trim();
     var msg = document.getElementById('f-msg').value.trim();
     var err = document.getElementById('formErr');
     if(!name || !email || !course || !pay || !agree || email.indexOf('@') < 0){
@@ -662,6 +666,7 @@
     body.append('entry.727972205', email);
     body.append('entry.1823597964', course.value);
     body.append('entry.587753714', pay.value);
+    body.append('entry.1769131421', referrer);
     body.append('entry.2124365302', msg);
     body.append('entry.1196918053', '同意します');
     fetch(GFORM_ACTION, { method: 'POST', mode: 'no-cors', body: body })
