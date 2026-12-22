@@ -169,6 +169,13 @@
   .tl-item:nth-child(5n+4) .tl-date{background:var(--green);}
   .tl-item:nth-child(5n+5) .tl-date{background:var(--red);}
   .tl-item.tl-denim .tl-date{background:var(--yellow); color:#1a1a2e;}
+  .tl-item.tl-guru .tl-date{background:var(--hotpink);}
+  .tl-item.tl-seminar .tl-date{background:var(--orange);}
+  .tl-item.tl-yoga .tl-date{background:var(--green);}
+  .tl-item.tl-sfs .tl-date{background:#7c3aed;}
+  .tl-legend{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:center; margin-top:16px; font-size:13.5px; font-weight:700; color:#fff;}
+  .tl-legend span{display:inline-flex; align-items:center; gap:6px;}
+  .tl-legend i{width:14px; height:14px; border-radius:4px; display:inline-block;}
   .tl-text{font-size:15.5px; font-weight:700;}
   /* courses */
   .price-line{text-align:center; font-family:"Noto Sans JP",sans-serif; font-weight:900; font-size:17px; margin:8px 0 18px;}
@@ -472,22 +479,23 @@
     <div class="rule"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <p class="h2-sub">2026.12.21（月）〜2027.3.7（日）・77日間（11週間）<br>オンライン（Zoom＋専用オープンチャット）</p>
     <div class="timeline">
-      <div class="tl-item"><span class="tl-date">12/21（月）</span><span class="tl-text">キックオフグルコン①（昼 12:00-13:30）</span></div>
-      <div class="tl-item"><span class="tl-date">12月〜</span><span class="tl-text">魅せ方セミナー（動画）</span></div>
-      <div class="tl-item"><span class="tl-date">12/30（水）朝</span><span class="tl-text">オンラインヨガレッスン①</span></div>
-      <div class="tl-item"><span class="tl-date">1/8（金）</span><span class="tl-text">食養生セミナー（昼 12:00〜）</span></div>
-      <div class="tl-item"><span class="tl-date">1/11（月）</span><span class="tl-text">グルコン②（夜 20:30-22:00）</span></div>
-      <div class="tl-item"><span class="tl-date">1/15（金）朝</span><span class="tl-text">オンラインヨガレッスン②</span></div>
-      <div class="tl-item"><span class="tl-date">1月後半</span><span class="tl-text">むくみセミナー</span></div>
-      <div class="tl-item"><span class="tl-date">1/25（月）</span><span class="tl-text">グルコン③（昼 12:00-13:30）</span></div>
-      <div class="tl-item"><span class="tl-date">2/6（土）朝</span><span class="tl-text">オンラインヨガレッスン③</span></div>
-      <div class="tl-item"><span class="tl-date">2/8（月）</span><span class="tl-text">グルコン④（夜 20:30-22:00）</span></div>
-      <div class="tl-item"><span class="tl-date">2/22（月）</span><span class="tl-text">グルコン⑤（昼 12:00-13:30）</span></div>
-      <div class="tl-item"><span class="tl-date">2/26（金）</span><span class="tl-text">SFS春 無料招待（昼 12:00／夜 21:00）</span></div>
-      <div class="tl-item"><span class="tl-date">3/1（月）</span><span class="tl-text">グルコン⑥（夜 20:30-22:00）</span></div>
+      <div class="tl-item tl-guru"><span class="tl-date">12/21（月）</span><span class="tl-text">キックオフグルコン①（昼 12:00-13:30）</span></div>
+      <div class="tl-item tl-seminar"><span class="tl-date">12月〜</span><span class="tl-text">魅せ方セミナー（動画）</span></div>
+      <div class="tl-item tl-yoga"><span class="tl-date">12/30（水）朝</span><span class="tl-text">オンラインヨガレッスン①（9:00〜）</span></div>
+      <div class="tl-item tl-seminar"><span class="tl-date">1/8（金）</span><span class="tl-text">食養生セミナー（昼 12:00〜）</span></div>
+      <div class="tl-item tl-guru"><span class="tl-date">1/11（月）</span><span class="tl-text">グルコン②（夜 20:30-22:00）</span></div>
+      <div class="tl-item tl-yoga"><span class="tl-date">1/15（金）夜</span><span class="tl-text">オンラインヨガレッスン②（20:00〜）</span></div>
+      <div class="tl-item tl-seminar"><span class="tl-date">1月後半</span><span class="tl-text">むくみセミナー</span></div>
+      <div class="tl-item tl-guru"><span class="tl-date">1/25（月）</span><span class="tl-text">グルコン③（昼 12:00-13:30）</span></div>
+      <div class="tl-item tl-yoga"><span class="tl-date">2/6（土）朝</span><span class="tl-text">オンラインヨガレッスン③（9:00〜）</span></div>
+      <div class="tl-item tl-guru"><span class="tl-date">2/8（月）</span><span class="tl-text">グルコン④（夜 20:30-22:00）</span></div>
+      <div class="tl-item tl-guru"><span class="tl-date">2/22（月）</span><span class="tl-text">グルコン⑤（昼 12:00-13:30）</span></div>
+      <div class="tl-item tl-sfs"><span class="tl-date">2/26（金）</span><span class="tl-text">SFS春 無料招待（昼 12:00／夜 21:00）</span></div>
+      <div class="tl-item tl-guru"><span class="tl-date">3/1（月）</span><span class="tl-text">グルコン⑥（夜 20:30-22:00）</span></div>
       <div class="tl-item tl-denim"><span class="tl-date">3/7（日）</span><span class="tl-text">デニムとミモザの会</span></div>
     </div>
     <p class="note">※グルコンは隔週月曜・全6回。<br>昼12:00-13:30と夜20:30-22:00を交互に行うよ。</p>
+    <div class="tl-legend"><span><i style="background:var(--hotpink)"></i>グルコン</span><span><i style="background:var(--orange)"></i>セミナー</span><span><i style="background:var(--green)"></i>ヨガ</span><span><i style="background:#7c3aed"></i>SFS春</span><span><i style="background:var(--yellow)"></i>デニムとミモザの会</span></div>
   </section>
 
   <section class="bg bg-orange">
